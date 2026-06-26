@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ultra Plast — [PLACEHOLDER COPY: one-sentence company description for SEO meta]" />
+  <title>Ultra Plast — Blown Film Manufacturer</title>
+
+  <!-- Google Fonts: Space Grotesk (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- [FILL: favicon] -->
+  <!-- <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" /> -->
+</head>
+<body>
+
+<!-- ╔══════════════════════════════════════════════════════╗
+     ║  HEADER                                              ║
+     ╚══════════════════════════════════════════════════════╝ -->
+<header class="site-header" role="banner">
+  <div class="container">
+    <!-- [FILL: logo — replace text wordmark with SVG/image logo] -->
+    <a href="index.html" class="site-logo" aria-label="Ultra Plast — Home">
+      <span class="site-logo__mark" aria-hidden="true"></span>
+      <span class="site-logo__text">ULTRA<span> PLAST</span></span>
+    </a>
+
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="index.html"    class="site-nav__link" aria-current="page">Home</a>
+      <a href="products.html" class="site-nav__link">Products</a>
+      <a href="about.html"    class="site-nav__link">About</a>
+      <a href="contact.html"  class="site-nav__link">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button class="lang-toggle__btn is-active" data-lang="en" aria-pressed="true">EN</button>
+        <!-- TODO: i18n — wire Arabic locale when ready -->
+        <button class="lang-toggle__btn" data-lang="ar" aria-pressed="false" title="Arabic (coming soon)">AR</button>
+      </div>
+
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-controls="mobile-nav"
+        aria-expanded="false"
+        aria-label="Open navigation menu"
+      >
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Nav Drawer -->
+<div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+  <div class="mobile-nav__backdrop"></div>
+  <nav class="mobile-nav__panel" aria-label="Mobile navigation">
+    <ul class="mobile-nav__links">
+      <li><a href="index.html"    class="mobile-nav__link">Home <span aria-hidden="true">→</span></a></li>
+      <li><a href="products.html" class="mobile-nav__link">Products <span aria-hidden="true">→</span></a></li>
+      <li><a href="about.html"    class="mobile-nav__link">About <span aria-hidden="true">→</span></a></li>
+      <li><a href="contact.html"  class="mobile-nav__link">Contact <span aria-hidden="true">→</span></a></li>
+    </ul>
+    <div class="lang-toggle" role="group" aria-label="Language">
+      <button class="lang-toggle__btn is-active" data-lang="en">EN</button>
+      <button class="lang-toggle__btn" data-lang="ar">AR</button>
+    </div>
+  </nav>
+</div>
+
+<main id="main-content">
+
+<!-- ╔══════════════════════════════════════════════════════╗
+     ║  HERO — asymmetric editorial layout                  ║
+     ╚══════════════════════════════════════════════════════╝ -->
+<section class="hero" aria-label="Hero">
+  <div class="hero__film-surface" aria-hidden="true">
+    <div class="hero__sheen"></div>
+  </div>
+
+  <!-- Roll edge SVG — CSS/SVG film abstraction -->
+  <svg class="hero__roll-edge" aria-hidden="true" viewBox="0 0 600 800" preserveAspectRatio="xMaxYMid slice" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="rollGrad" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#00b8c4" stop-opacity="0.05"/>
+        <stop offset="50%" stop-color="#00e5f0" stop-opacity="0.14"/>
+        <stop offset="100%" stop-color="#7fefd6" stop-opacity="0.06"/>
+      </linearGradient>
+      <linearGradient id="rollEdge" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="transparent"/>
+        <stop offset="40%" stop-color="rgba(0,229,240,0.18)"/>
+        <stop offset="100%" stop-color="transparent"/>
+      </linearGradient>
+    </defs>
+    <!-- Film roll side surface -->
+    <ellipse cx="300" cy="400" rx="240" ry="390" fill="url(#rollGrad)"/>
+    <!-- Roll edge highlight -->
+    <ellipse cx="60" cy="400" rx="18" ry="390" fill="url(#rollEdge)"/>
+    <ellipse cx="540" cy="400" rx="18" ry="390" fill="url(#rollEdge)" opacity="0.5"/>
+    <!-- Film layers suggestion -->
+    <path d="M62 80 Q300 60 538 80" stroke="rgba(0,229,240,0.12)" stroke-width="1" fill="none"/>
+    <path d="M62 160 Q300 145 538 160" stroke="rgba(0,229,240,0.10)" stroke-width="1" fill="none"/>
+    <path d="M62 240 Q300 228 538 240" stroke="rgba(0,229,240,0.08)" stroke-width="1" fill="none"/>
+    <path d="M62 320 Q300 310 538 320" stroke="rgba(0,229,240,0.07)" stroke-width="1" fill="none"/>
+    <path d="M62 400 Q300 392 538 400" stroke="rgba(0,229,240,0.09)" stroke-width="1" fill="none"/>
+    <path d="M62 480 Q300 473 538 480" stroke="rgba(0,229,240,0.07)" stroke-width="1" fill="none"/>
+    <path d="M62 560 Q300 555 538 560" stroke="rgba(0,229,240,0.08)" stroke-width="1" fill="none"/>
+    <path d="M62 640 Q300 636 538 640" stroke="rgba(0,229,240,0.06)" stroke-width="1" fill="none"/>
+  </svg>
+
+  <div class="container">
+    <div class="hero__content">
+      <!-- Left copy block -->
+      <div class="hero__copy">
+        <p class="hero__eyebrow">Blown Film Manufacturing</p>
+
+        <h1 class="hero__headline">
+          [PLACEHOLDER COPY:<br>
+          <em>Main hero headline,</em><br>
+          2–4 words]
+        </h1>
+
+        <p class="hero__subline">
+          [PLACEHOLDER COPY: Hero subline — one or two sentences describing Ultra Plast's core offering and differentiation. Approx 20–30 words.]
+        </p>
+
+        <div class="hero__actions">
+          <a href="products.html" class="btn btn--accent btn--lg">
+            Explore Products
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="contact.html" class="btn btn--outline btn--lg">Get in Touch</a>
+        </div>
+      </div>
+
+      <!-- Right — 3-slide auto-rotating slider -->
+      <div class="hero__visual" aria-label="Product highlights">
+        <div class="hero-slider" role="region" aria-roledescription="carousel" aria-label="Product highlights" tabindex="0">
+
+          <!-- Slide 1 -->
+          <div class="hero-slide hero-slide--1 is-active" role="group" aria-roledescription="slide" aria-label="Slide 1 of 3">
+            <div class="hero-slide__film-layer" aria-hidden="true"></div>
+            <div class="hero-slide__img-slot" aria-label="[FILL: photo — packaging film rolls on production line]">
+              <!-- [FILL: <img src="assets/img/hero-slide-1-packaging-film.jpg" alt="Packaging film rolls on production line"> ] -->
+              <span>[FILL: product photo]</span>
+            </div>
+            <div class="hero-slide__meta">
+              <p class="hero-slide__tag">Packaging Film</p>
+              <h2 class="hero-slide__title">[PLACEHOLDER COPY: Slide 1 headline]</h2>
+              <p class="hero-slide__desc">[PLACEHOLDER COPY: Short slide description, 1 sentence.]</p>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="hero-slide hero-slide--2" role="group" aria-roledescription="slide" aria-label="Slide 2 of 3" aria-hidden="true">
+            <div class="hero-slide__film-layer" aria-hidden="true"></div>
+            <div class="hero-slide__img-slot" aria-label="[FILL: photo — shrink film application]">
+              <!-- [FILL: <img src="assets/img/hero-slide-2-shrink-film.jpg" alt="Heat-shrink film on pallets"> ] -->
+              <span>[FILL: product photo]</span>
+            </div>
+            <div class="hero-slide__meta">
+              <p class="hero-slide__tag">Shrink Film</p>
+              <h2 class="hero-slide__title">[PLACEHOLDER COPY: Slide 2 headline]</h2>
+              <p class="hero-slide__desc">[PLACEHOLDER COPY: Short slide description, 1 sentence.]</p>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="hero-slide hero-slide--3" role="group" aria-roledescription="slide" aria-label="Slide 3 of 3" aria-hidden="true">
+            <div class="hero-slide__film-layer" aria-hidden="true"></div>
+            <div class="hero-slide__img-slot" aria-label="[FILL: photo — printed bags]">
+              <!-- [FILL: <img src="assets/img/hero-slide-3-printed-bags.jpg" alt="Printed plastic bags"> ] -->
+              <span>[FILL: product photo]</span>
+            </div>
+            <div class="hero-slide__meta">
+              <p class="hero-slide__tag">Printed Bags</p>
+              <h2 class="hero-slide__title">[PLACEHOLDER COPY: Slide 3 headline]</h2>
+              <p class="hero-slide__desc">[PLACEHOLDER COPY: Short slide description, 1 sentence.]</p>
+            </div>
+          </div>
+
+          <!-- Controls -->
+          <div class="hero-slider__controls">
+            <div class="slider-dots" role="tablist" aria-label="Slider navigation">
+              <button class="slider-dot is-active" role="tab" aria-selected="true"  aria-label="Go to slide 1" data-index="0"></button>
+              <button class="slider-dot"           role="tab" aria-selected="false" aria-label="Go to slide 2" data-index="1"></button>
+              <button class="slider-dot"           role="tab" aria-selected="false" aria-label="Go to slide 3" data-index="2"></button>
+            </div>
+            <div class="slider-arrows">
+              <button class="slider-arrow" id="slider-prev" aria-label="Previous slide">&#8592;</button>
+              <button class="slider-arrow" id="slider-next" aria-label="Next slide">&#8594;</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll hint -->
+  <div class="hero__scroll-hint" aria-hidden="true">
+    <span class="hero__scroll-hint__bar"></span>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<div class="film-divider" aria-hidden="true"></div>
+
+<!-- ╔══════════════════════════════════════════════════════╗
+     ║  OUR PRODUCTS                                        ║
+     ╚══════════════════════════════════════════════════════╝ -->
+<section class="section products-section" aria-labelledby="products-heading">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-eyebrow">What We Make</p>
+      <h2 class="section-heading" id="products-heading">Our Product Range</h2>
+      <p class="section-subheading">[PLACEHOLDER COPY: One or two sentences introducing the blown-film product range and typical applications.]</p>
+    </div>
+
+    <div class="products-grid reveal-stagger">
+
+      <!-- Card 1 -->
+      <article class="product-card">
+        <div class="product-card__visual" aria-label="[FILL: photo — packaging film rolls]">
+          <!-- [FILL: <img class="product-card__img-slot" src="assets/img/cat-packaging-film.jpg" alt="LDPE packaging film rolls"> ] -->
+          <div class="film-roll-icon" aria-hidden="true"></div>
+        </div>
+        <div class="product-card__body">
+          <p class="product-card__tag">Film &amp; Rolls</p>
+          <h3 class="product-card__name">Packaging Film</h3>
+          <p class="product-card__desc">[PLACEHOLDER COPY: One-line description of LDPE/HDPE packaging film and its main uses.]</p>
+          <a href="products.html#packaging-film" class="product-card__link">
+            View products
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.5 7h9M7.5 3.5 11 7l-3.5 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="product-card">
+        <div class="product-card__visual" aria-label="[FILL: photo — shrink film on pallet]">
+          <div class="film-roll-icon" aria-hidden="true"></div>
+        </div>
+        <div class="product-card__body">
+          <p class="product-card__tag">Heat-Shrink</p>
+          <h3 class="product-card__name">Shrink Film</h3>
+          <p class="product-card__desc">[PLACEHOLDER COPY: One-line description of heat-shrink film and bundling/wrapping applications.]</p>
+          <a href="products.html#shrink-film" class="product-card__link">
+            View products
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.5 7h9M7.5 3.5 11 7l-3.5 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="product-card">
+        <div class="product-card__visual" aria-label="[FILL: photo — plastic bags]">
+          <div class="film-roll-icon" aria-hidden="true"></div>
+        </div>
+        <div class="product-card__body">
+          <p class="product-card__tag">Bags</p>
+          <h3 class="product-card__name">Plastic Bags</h3>
+          <p class="product-card__desc">[PLACEHOLDER COPY: One-line description of flat and gusseted plastic bag range.]</p>
+          <a href="products.html#plastic-bags" class="product-card__link">
+            View products
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.5 7h9M7.5 3.5 11 7l-3.5 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- Card 4 -->
+      <article class="product-card">
+        <div class="product-card__visual" aria-label="[FILL: photo — heat-sealed bags]">
+          <div class="film-roll-icon" aria-hidden="true"></div>
+        </div>
+        <div class="product-card__body">
+          <p class="product-card__tag">Heat-Seal</p>
+          <h3 class="product-card__name">Heat-Sealed &amp; Heat-Cut Bags</h3>
+          <p class="product-card__desc">[PLACEHOLDER COPY: One-line description of heat-sealed and heat-cut bag types.]</p>
+          <a href="products.html#heat-sealed-bags" class="product-card__link">
+            View products
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.5 7h9M7.5 3.5 11 7l-3.5 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- Card 5 -->
+      <article class="product-card">
+        <div class="product-card__visual" aria-label="[FILL: photo — printed film bags]">
+          <div class="film-roll-icon" aria-hidden="true"></div>
+        </div>
+        <div class="product-card__body">
+          <p class="product-card__tag">Custom Print</p>
+          <h3 class="product-card__name">Printed Film &amp; Bags</h3>
+          <p class="product-card__desc">[PLACEHOLDER COPY: One-line description of flexographic printing on film and bags.]</p>
+          <a href="products.html#printed-film" class="product-card__link">
+            View products
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.5 7h9M7.5 3.5 11 7l-3.5 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- Card 6 -->
+      <article class="product-card">
+        <div class="product-card__visual" aria-label="[FILL: photo — agricultural mulch film in field]">
+          <div class="film-roll-icon" aria-hidden="true"></div>
+        </div>
+        <div class="product-card__body">
+          <p class="product-card__tag">Agriculture</p>
+          <h3 class="product-card__name">Agricultural / Mulch Film</h3>
+          <p class="product-card__desc">[PLACEHOLDER COPY: One-line description of agricultural mulch film and greenhouse cover use.]</p>
+          <a href="products.html#agricultural-film" class="product-card__link">
+            View products
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.5 7h9M7.5 3.5 11 7l-3.5 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </article>
+
+    </div>
+
+    <div style="margin-top: var(--sp-10); text-align: center;" class="reveal">
+      <a href="products.html" class="btn btn--outline btn--lg">View Full Product Catalogue</a>
+    </div>
+  </div>
+</section>
+
+<div class="film-divider" aria-hidden="true"></div>
+
+<!-- ╔══════════════════════════════════════════════════════╗
+     ║  WHY ULTRA PLAST                                     ║
+     ╚══════════════════════════════════════════════════════╝ -->
+<section class="section why-section" aria-labelledby="why-heading">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-eyebrow" style="color:var(--color-accent);">Why Work With Us</p>
+      <h2 class="section-heading" id="why-heading" style="color:#fff;">What Sets Ultra Plast Apart</h2>
+      <p class="section-subheading" style="color:rgba(255,255,255,0.55);">[PLACEHOLDER COPY: 1–2 sentences framing Ultra Plast's value proposition.]</p>
+    </div>
+
+    <div class="why-grid reveal-stagger">
+
+      <div class="why-card">
+        <div class="why-card__icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h3 class="why-card__title">Consistent Quality Control</h3>
+        <p class="why-card__desc">[PLACEHOLDER COPY: Describe quality assurance process — in-line gauging, thickness tolerances, testing standards.]</p>
+      </div>
+
+      <div class="why-card">
+        <div class="why-card__icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+        </div>
+        <h3 class="why-card__title">Custom Widths &amp; Gauges</h3>
+        <p class="why-card__desc">[PLACEHOLDER COPY: Describe width and gauge flexibility — range of microns, slit-to-size options, minimum order qty.]</p>
+      </div>
+
+      <div class="why-card">
+        <div class="why-card__icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+        </div>
+        <h3 class="why-card__title">Fast Lead Times</h3>
+        <p class="why-card__desc">[PLACEHOLDER COPY: Describe production speed, stock availability, and typical order-to-delivery window.]</p>
+      </div>
+
+      <div class="why-card">
+        <div class="why-card__icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </div>
+        <h3 class="why-card__title">Food-Safe Materials</h3>
+        <p class="why-card__desc">[PLACEHOLDER COPY: Describe food-contact grade resin options, applicable standards, and packaging safety.]</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ╔══════════════════════════════════════════════════════╗
+     ║  OUR PROCESS                                         ║
+     ╚══════════════════════════════════════════════════════╝ -->
+<section class="section process-section" aria-labelledby="process-heading">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-eyebrow">How We Produce</p>
+      <h2 class="section-heading" id="process-heading">From Resin to Roll</h2>
+      <p class="section-subheading">[PLACEHOLDER COPY: Brief intro to the blown-film extrusion process and inline QC.]</p>
+    </div>
+
+    <ol class="process-track reveal-stagger" aria-label="Production steps">
+
+      <li class="process-step">
+        <div class="process-step__num" aria-hidden="true">
+          <span class="process-step__num-inner">1</span>
+        </div>
+        <span class="process-step__icon" aria-hidden="true">🧪</span>
+        <h3 class="process-step__label">Resin &amp; Blending</h3>
+        <p class="process-step__desc">[PLACEHOLDER COPY: Resin selection and compound mixing step description.]</p>
+      </li>
+
+      <li class="process-step">
+        <div class="process-step__num" aria-hidden="true">
+          <span class="process-step__num-inner">2</span>
+        </div>
+        <span class="process-step__icon" aria-hidden="true">🏭</span>
+        <h3 class="process-step__label">Extrusion &amp; Film Blowing</h3>
+        <p class="process-step__desc">[PLACEHOLDER COPY: Die head, air ring, and blown bubble formation step description.]</p>
+      </li>
+
+      <li class="process-step">
+        <div class="process-step__num" aria-hidden="true">
+          <span class="process-step__num-inner">3</span>
+        </div>
+        <span class="process-step__icon" aria-hidden="true">🖨️</span>
+        <h3 class="process-step__label">Printing</h3>
+        <p class="process-step__desc">[PLACEHOLDER COPY: Flexographic printing stations, colour count, and registration step description.]</p>
+      </li>
+
+      <li class="process-step">
+        <div class="process-step__num" aria-hidden="true">
+          <span class="process-step__num-inner">4</span>
+        </div>
+        <span class="process-step__icon" aria-hidden="true">✂️</span>
+        <h3 class="process-step__label">Cutting &amp; Sealing</h3>
+        <p class="process-step__desc">[PLACEHOLDER COPY: Slitting, heat-cutting, and bag-sealing station step description.]</p>
+      </li>
+
+      <li class="process-step">
+        <div class="process-step__num" aria-hidden="true">
+          <span class="process-step__num-inner">5</span>
+        </div>
+        <span class="process-step__icon" aria-hidden="true">🔬</span>
+        <h3 class="process-step__label">Quality Check</h3>
+        <p class="process-step__desc">[PLACEHOLDER COPY: In-line gauge testing, sampling, and final QC inspection step description.]</p>
+      </li>
+
+      <li class="process-step">
+        <div class="process-step__num" aria-hidden="true">
+          <span class="process-step__num-inner">6</span>
+        </div>
+        <span class="process-step__icon" aria-hidden="true">📦</span>
+        <h3 class="process-step__label">Packaging</h3>
+        <p class="process-step__desc">[PLACEHOLDER COPY: Roll wrapping, labelling, palletising, and dispatch step description.]</p>
+      </li>
+
+    </ol>
+  </div>
+</section>
+
+<div class="film-divider" aria-hidden="true"></div>
+
+<!-- ╔══════════════════════════════════════════════════════╗
+     ║  CERTIFICATIONS STRIP                                ║
+     ╚══════════════════════════════════════════════════════╝ -->
+<section class="certs-section" aria-labelledby="certs-heading">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-eyebrow">Standards &amp; Compliance</p>
+      <h2 class="section-heading" id="certs-heading">Certifications</h2>
+    </div>
+
+    <div class="certs-grid reveal-stagger">
+      <!-- [FILL: certificate name + logo] — repeat for each certification -->
+      <div class="cert-badge">
+        <div class="cert-badge__icon-slot" aria-hidden="true">🏅</div>
+        <p class="cert-badge__label">[FILL: Certificate name]</p>
+      </div>
+      <div class="cert-badge">
+        <div class="cert-badge__icon-slot" aria-hidden="true">🏅</div>
+        <p class="cert-badge__label">[FILL: Certificate name]</p>
+      </div>
+      <div class="cert-badge">
+        <div class="cert-badge__icon-slot" aria-hidden="true">🏅</div>
+        <p class="cert-badge__label">[FILL: Certificate name]</p>
+      </div>
+      <div class="cert-badge">
+        <div class="cert-badge__icon-slot" aria-hidden="true">🏅</div>
+        <p class="cert-badge__label">[FILL: Certificate name]</p>
+      </div>
+    </div>
+
+    <p class="certs-coming-soon">Certification documentation will be listed here at launch.</p>
+  </div>
+</section>
+
+<!-- ╔══════════════════════════════════════════════════════╗
+     ║  CLOSING CTA BAND                                    ║
+     ╚══════════════════════════════════════════════════════╝ -->
+<section class="cta-band" aria-labelledby="cta-heading">
+  <div class="container">
+    <div class="cta-band__inner reveal">
+      <div>
+        <h2 class="cta-band__heading" id="cta-heading">
+          Ready to source<br>your film requirements?
+        </h2>
+        <p class="cta-band__sub">[PLACEHOLDER COPY: One sentence inviting buyers/distributors to get in touch for samples or quotes.]</p>
+      </div>
+      <div class="cta-band__actions">
+        <a href="contact.html" class="btn btn--accent btn--lg">Contact Us</a>
+        <a href="products.html" class="btn btn--outline btn--lg" style="color:#fff; border-color:rgba(255,255,255,0.25);">View Products</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ╔══════════════════════════════════════════════════════╗
+     ║  FOOTER                                              ║
+     ╚══════════════════════════════════════════════════════╝ -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+
+      <!-- Col 1: Brand -->
+      <div>
+        <div class="footer-col__logo">ULTRA<span> PLAST</span></div>
+        <p class="footer-col__blurb">[PLACEHOLDER COPY: 2–3 sentence company description for the footer — what Ultra Plast makes, where it operates, and why customers choose it.]</p>
+        <!-- [FILL: social links] -->
+        <div class="social-icons" aria-label="Social media">
+          <a href="#" class="social-icon" aria-label="[FILL: LinkedIn]" title="[FILL: social link]">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="[FILL: Facebook]" title="[FILL: social link]">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="[FILL: Instagram]" title="[FILL: social link]">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Col 2: Quick Links -->
+      <div>
+        <h3 class="footer-col__heading">Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 3: Products -->
+      <div>
+        <h3 class="footer-col__heading">Products</h3>
+        <ul class="footer-links">
+          <li><a href="products.html#packaging-film">Packaging Film</a></li>
+          <li><a href="products.html#shrink-film">Shrink Film</a></li>
+          <li><a href="products.html#plastic-bags">Plastic Bags</a></li>
+          <li><a href="products.html#heat-sealed-bags">Heat-Sealed Bags</a></li>
+          <li><a href="products.html#printed-film">Printed Film &amp; Bags</a></li>
+          <li><a href="products.html#agricultural-film">Agricultural Film</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 4: Contact -->
+      <div>
+        <h3 class="footer-col__heading">Contact</h3>
+        <ul class="footer-contact-list">
+          <li class="footer-contact-item">
+            <svg class="footer-contact-item__icon" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M9 1C5.69 1 3 3.69 3 7c0 4.5 6 10 6 10s6-5.5 6-10c0-3.31-2.69-6-6-6zm0 8a2 2 0 1 1 0-4 2 2 0 0 1 0 4z"/></svg>
+            <span>[FILL: address]</span>
+          </li>
+          <li class="footer-contact-item">
+            <svg class="footer-contact-item__icon" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 3h2l2 4.5-1.5 1a11 11 0 0 0 5 5l1-1.5L15 13v2a2 2 0 0 1-2 2A13 13 0 0 1 1 5a2 2 0 0 1 2-2z"/></svg>
+            <span>[FILL: phone]</span>
+          </li>
+          <li class="footer-contact-item">
+            <svg class="footer-contact-item__icon" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><rect x="1" y="4" width="16" height="11" rx="2"/><path d="m1 4 8 7 8-7"/></svg>
+            <span>[FILL: email]</span>
+          </li>
+          <li class="footer-contact-item">
+            <svg class="footer-contact-item__icon" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><rect x="2" y="2" width="14" height="14" rx="2"/><path d="M6 6h6M6 9h6M6 12h4"/></svg>
+            <span>P.O. Box: [FILL: P.O. Box]</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-bottom__copy">&copy; <span id="footer-year"></span> Ultra Plast. All rights reserved.</p>
+      <div class="footer-bottom__film-line" aria-hidden="true"></div>
+      <p class="footer-bottom__copy">Plastic Film Manufacturing</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('footer-year').textContent = new Date().getFullYear();
+</script>
+<script src="js/main.js"></script>
+</body>
+</html>

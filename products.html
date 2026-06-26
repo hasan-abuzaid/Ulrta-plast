@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ultra Plast product catalogue — packaging film, shrink film, plastic bags, heat-sealed bags, printed film, and agricultural film." />
+  <title>Products — Ultra Plast</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <!-- [FILL: favicon] -->
+</head>
+<body>
+
+<!-- HEADER (shared) -->
+<header class="site-header" role="banner">
+  <div class="container">
+    <a href="index.html" class="site-logo" aria-label="Ultra Plast — Home">
+      <span class="site-logo__mark" aria-hidden="true"></span>
+      <span class="site-logo__text">ULTRA<span> PLAST</span></span>
+    </a>
+
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="index.html"    class="site-nav__link">Home</a>
+      <a href="products.html" class="site-nav__link" aria-current="page">Products</a>
+      <a href="about.html"    class="site-nav__link">About</a>
+      <a href="contact.html"  class="site-nav__link">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button class="lang-toggle__btn is-active" data-lang="en" aria-pressed="true">EN</button>
+        <button class="lang-toggle__btn" data-lang="ar" aria-pressed="false" title="Arabic (coming soon)">AR</button>
+      </div>
+      <button class="menu-toggle" id="menu-toggle" aria-controls="mobile-nav" aria-expanded="false" aria-label="Open navigation menu">
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobile-nav">
+  <div class="mobile-nav__backdrop"></div>
+  <nav class="mobile-nav__panel" aria-label="Mobile navigation">
+    <ul class="mobile-nav__links">
+      <li><a href="index.html"    class="mobile-nav__link">Home <span aria-hidden="true">→</span></a></li>
+      <li><a href="products.html" class="mobile-nav__link">Products <span aria-hidden="true">→</span></a></li>
+      <li><a href="about.html"    class="mobile-nav__link">About <span aria-hidden="true">→</span></a></li>
+      <li><a href="contact.html"  class="mobile-nav__link">Contact <span aria-hidden="true">→</span></a></li>
+    </ul>
+    <div class="lang-toggle" role="group" aria-label="Language">
+      <button class="lang-toggle__btn is-active" data-lang="en">EN</button>
+      <button class="lang-toggle__btn" data-lang="ar">AR</button>
+    </div>
+  </nav>
+</div>
+
+<main id="main-content">
+
+<!-- PAGE HERO -->
+<section class="page-hero" aria-label="Products page header">
+  <div class="container">
+    <div class="page-hero__content">
+      <p class="page-hero__eyebrow">Blown Film Line</p>
+      <h1 class="page-hero__heading">Our Products</h1>
+      <p class="page-hero__desc">[PLACEHOLDER COPY: 1–2 sentences describing the full range of blown-film products Ultra Plast manufactures and the industries they serve.]</p>
+    </div>
+  </div>
+</section>
+
+<div class="film-divider" aria-hidden="true"></div>
+
+<!-- PRODUCTS CATALOGUE -->
+<section class="section" aria-labelledby="catalogue-heading">
+  <div class="container">
+    <h2 class="visually-hidden" id="catalogue-heading">Product Catalogue</h2>
+
+    <!-- Filter bar -->
+    <div class="filter-bar" role="group" aria-label="Filter products by category">
+      <button class="filter-chip is-active" data-filter="all">All Products</button>
+      <button class="filter-chip" data-filter="packaging-film">Packaging Film</button>
+      <button class="filter-chip" data-filter="shrink-film">Shrink Film</button>
+      <button class="filter-chip" data-filter="plastic-bags">Plastic Bags</button>
+      <button class="filter-chip" data-filter="heat-sealed-bags">Heat-Sealed Bags</button>
+      <button class="filter-chip" data-filter="printed-film">Printed Film &amp; Bags</button>
+      <button class="filter-chip" data-filter="agricultural-film">Agricultural Film</button>
+    </div>
+
+    <!-- ── Category: Packaging Film ─────────────────────── -->
+    <div class="product-category reveal" id="packaging-film" data-category="packaging-film">
+      <div class="product-category__header">
+        <h2 class="product-category__title">Packaging Film</h2>
+        <span class="product-category__count">4 products</span>
+      </div>
+
+      <div style="display:flex; flex-direction:column; gap:var(--sp-5);">
+
+        <article class="prod-card">
+          <div class="prod-card__visual">
+            <div class="prod-card__visual-placeholder">
+              <!-- [FILL: <img src="assets/img/prod-ldpe-general-film.jpg" alt="LDPE general purpose film roll"> ] -->
+              <span class="prod-card__visual-icon" aria-hidden="true">🎞️</span>
+              <span>[FILL: product photo]</span>
+            </div>
+          </div>
+          <div class="prod-card__body">
+            <h3 class="prod-card__name">[FILL: product name — e.g. LDPE General Purpose Film]</h3>
+            <p class="prod-card__desc">[PLACEHOLDER COPY: 2–3 sentence description of this film's properties, typical applications (e.g. wrapping, lining), and end-use industries.]</p>
+            <dl class="prod-card__specs">
+              <div class="spec-row">
+                <dt class="spec-row__label">Material</dt>
+                <dd class="spec-row__value spec-placeholder">[FILL]</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-row__label">Thickness / Gauge</dt>
+                <dd class="spec-row__value spec-placeholder">[FILL]</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-row__label">Width</dt>
+                <dd class="spec-row__value spec-placeholder">[FILL]</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-row__label">Roll Size</dt>
+                <dd class="spec-row__value spec-placeholder">[FILL]</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-row__label">Application</dt>
+                <dd class="spec-row__value spec-placeholder">[FILL]</dd>
+              </div>
+              <div class="spec-row">
+                <dt class="spec-row__label">Colour Options</dt>
+                <dd class="spec-row__value spec-placeholder">[FILL]</dd>
+              </div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="prod-card">
+          <div class="prod-card__visual">
+            <div class="prod-card__visual-placeholder">
+              <!-- [FILL: <img src="assets/img/prod-hdpe-film.jpg" alt="HDPE film roll"> ] -->
+              <span class="prod-card__visual-icon" aria-hidden="true">🎞️</span>
+              <span>[FILL: product photo]</span>
+            </div>
+          </div>
+          <div class="prod-card__body">
+            <h3 class="prod-card__name">[FILL: product name — e.g. HDPE Film]</h3>
+            <p class="prod-card__desc">[PLACEHOLDER COPY: 2–3 sentence description of HDPE film, stiffness characteristics, and applications such as bag lining or moisture barriers.]</p>
+            <dl class="prod-card__specs">
+              <div class="spec-row"><dt class="spec-row__label">Material</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Thickness / Gauge</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Width</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Roll Size</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Application</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Colour Options</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="prod-card">
+          <div class="prod-card__visual">
+            <div class="prod-card__visual-placeholder">
+              <span class="prod-card__visual-icon" aria-hidden="true">🎞️</span>
+              <span>[FILL: product photo]</span>
+            </div>
+          </div>
+          <div class="prod-card__body">
+            <h3 class="prod-card__name">[FILL: product name]</h3>
+            <p class="prod-card__desc">[PLACEHOLDER COPY: Description of this packaging film variant.]</p>
+            <dl class="prod-card__specs">
+              <div class="spec-row"><dt class="spec-row__label">Material</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Thickness / Gauge</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Width</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Roll Size</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Application</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Colour Options</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="prod-card">
+          <div class="prod-card__visual">
+            <div class="prod-card__visual-placeholder">
+              <span class="prod-card__visual-icon" aria-hidden="true">🎞️</span>
+              <span>[FILL: product photo]</span>
+            </div>
+          </div>
+          <div class="prod-card__body">
+            <h3 class="prod-card__name">[FILL: product name]</h3>
+            <p class="prod-card__desc">[PLACEHOLDER COPY: Description of this packaging film variant.]</p>
+            <dl class="prod-card__specs">
+              <div class="spec-row"><dt class="spec-row__label">Material</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Thickness / Gauge</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Width</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Roll Size</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Application</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Colour Options</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+            </dl>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- ── Category: Shrink Film ──────────────────────────── -->
+    <div class="product-category reveal" id="shrink-film" data-category="shrink-film">
+      <div class="product-category__header">
+        <h2 class="product-category__title">Shrink Film / Heat-Shrink Film</h2>
+        <span class="product-category__count">3 products</span>
+      </div>
+
+      <div style="display:flex; flex-direction:column; gap:var(--sp-5);">
+
+        <article class="prod-card">
+          <div class="prod-card__visual">
+            <div class="prod-card__visual-placeholder">
+              <!-- [FILL: <img src="assets/img/prod-shrink-film-pallet.jpg" alt="Shrink film wrapped around pallet"> ] -->
+              <span class="prod-card__visual-icon" aria-hidden="true">📦</span>
+              <span>[FILL: product photo]</span>
+            </div>
+          </div>
+          <div class="prod-card__body">
+            <h3 class="prod-card__name">[FILL: product name — e.g. Pallet Shrink Film]</h3>
+            <p class="prod-card__desc">[PLACEHOLDER COPY: Description of shrink film for pallet wrapping — shrink ratio, temperature range, and load stabilization use.]</p>
+            <dl class="prod-card__specs">
+              <div class="spec-row"><dt class="spec-row__label">Material</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Thickness / Gauge</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Width</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Shrink Ratio</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Application</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Colour Options</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="prod-card">
+          <div class="prod-card__visual">
+            <div class="prod-card__visual-placeholder">
+              <span class="prod-card__visual-icon" aria-hidden="true">📦</span>
+              <span>[FILL: product photo]</span>
+            </div>
+          </div>
+          <div class="prod-card__body">
+            <h3 class="prod-card__name">[FILL: product name — e.g. Bundling Shrink Film]</h3>
+            <p class="prod-card__desc">[PLACEHOLDER COPY: Description of shrink film for bottle/can bundling — transparency, gloss, and retail display applications.]</p>
+            <dl class="prod-card__specs">
+              <div class="spec-row"><dt class="spec-row__label">Material</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Thickness / Gauge</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Width</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Shrink Ratio</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Application</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Colour Options</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="prod-card">
+          <div class="prod-card__visual">
+            <div class="prod-card__visual-placeholder">
+              <span class="prod-card__visual-icon" aria-hidden="true">📦</span>
+              <span>[FILL: product photo]</span>
+            </div>
+          </div>
+          <div class="prod-card__body">
+            <h3 class="prod-card__name">[FILL: product name]</h3>
+            <p class="prod-card__desc">[PLACEHOLDER COPY: Description of this shrink film variant.]</p>
+            <dl class="prod-card__specs">
+              <div class="spec-row"><dt class="spec-row__label">Material</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Thickness / Gauge</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Width</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Shrink Ratio</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Application</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Colour Options</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+            </dl>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- ── Category: Plastic Bags ─────────────────────────── -->
+    <div class="product-category reveal" id="plastic-bags" data-category="plastic-bags">
+      <div class="product-category__header">
+        <h2 class="product-category__title">Plastic Bags (Flat &amp; Gusseted)</h2>
+        <span class="product-category__count">4 products</span>
+      </div>
+
+      <div style="display:flex; flex-direction:column; gap:var(--sp-5);">
+
+        <article class="prod-card">
+          <div class="prod-card__visual">
+            <div class="prod-card__visual-placeholder">
+              <!-- [FILL: <img src="assets/img/prod-flat-bag.jpg" alt="Flat plastic bags in stack"> ] -->
+              <span class="prod-card__visual-icon" aria-hidden="true">🛍️</span>
+              <span>[FILL: product photo]</span>
+            </div>
+          </div>
+          <div class="prod-card__body">
+            <h3 class="prod-card__name">[FILL: product name — e.g. Flat Poly Bag]</h3>
+            <p class="prod-card__desc">[PLACEHOLDER COPY: Description of flat poly bags — opening type, seal quality, and food/industrial packaging applications.]</p>
+            <dl class="prod-card__specs">
+              <div class="spec-row"><dt class="spec-row__label">Material</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Thickness / Gauge</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Bag Size (W × L)</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Seal Type</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Application</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Colour Options</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="prod-card">
+          <div class="prod-card__visual">
+            <div class="prod-card__visual-placeholder">
+              <span class="prod-card__visual-icon" aria-hidden="true">🛍️</span>
+              <span>[FILL: product photo]</span>
+            </div>
+          </div>
+          <div class="prod-card__body">
+            <h3 class="prod-card__name">[FILL: product name — e.g. Gusseted Bag]</h3>
+            <p class="prod-card__desc">[PLACEHOLDER COPY: Description of side- or bottom-gusseted bags for bulk goods, produce, or retail display.]</p>
+            <dl class="prod-card__specs">
+              <div class="spec-row"><dt class="spec-row__label">Material</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Thickness / Gauge</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Bag Size (W × L)</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Gusset</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Application</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Colour Options</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="prod-card">
+          <div class="prod-card__visual"><div class="prod-card__visual-placeholder"><span class="prod-card__visual-icon" aria-hidden="true">🛍️</span><span>[FILL: product photo]</span></div></div>
+          <div class="prod-card__body">
+            <h3 class="prod-card__name">[FILL: product name]</h3>
+            <p class="prod-card__desc">[PLACEHOLDER COPY: Description of this plastic bag variant.]</p>
+            <dl class="prod-card__specs">
+              <div class="spec-row"><dt class="spec-row__label">Material</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Thickness / Gauge</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Bag Size</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Seal Type</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Application</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Colour Options</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="prod-card">
+          <div class="prod-card__visual"><div class="prod-card__visual-placeholder"><span class="prod-card__visual-icon" aria-hidden="true">🛍️</span><span>[FILL: product photo]</span></div></div>
+          <div class="prod-card__body">
+            <h3 class="prod-card__name">[FILL: product name]</h3>
+            <p class="prod-card__desc">[PLACEHOLDER COPY: Description of this plastic bag variant.]</p>
+            <dl class="prod-card__specs">
+              <div class="spec-row"><dt class="spec-row__label">Material</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Thickness / Gauge</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Bag Size</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Seal Type</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Application</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Colour Options</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+            </dl>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- ── Category: Heat-Sealed / Heat-Cut Bags ─────────── -->
+    <div class="product-category reveal" id="heat-sealed-bags" data-category="heat-sealed-bags">
+      <div class="product-category__header">
+        <h2 class="product-category__title">Heat-Sealed &amp; Heat-Cut Bags</h2>
+        <span class="product-category__count">3 products</span>
+      </div>
+
+      <div style="display:flex; flex-direction:column; gap:var(--sp-5);">
+
+        <article class="prod-card">
+          <div class="prod-card__visual"><div class="prod-card__visual-placeholder"><span class="prod-card__visual-icon" aria-hidden="true">🔥</span><span>[FILL: product photo]</span></div></div>
+          <div class="prod-card__body">
+            <h3 class="prod-card__name">[FILL: product name — e.g. Bottom-Sealed Bag]</h3>
+            <p class="prod-card__desc">[PLACEHOLDER COPY: Description of bottom-sealed bags, seal strength, and typical packaging use.]</p>
+            <dl class="prod-card__specs">
+              <div class="spec-row"><dt class="spec-row__label">Material</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Thickness / Gauge</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Bag Size</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Seal Type</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Application</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Colour Options</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="prod-card">
+          <div class="prod-card__visual"><div class="prod-card__visual-placeholder"><span class="prod-card__visual-icon" aria-hidden="true">🔥</span><span>[FILL: product photo]</span></div></div>
+          <div class="prod-card__body">
+            <h3 class="prod-card__name">[FILL: product name — e.g. Heat-Cut Handle Bag]</h3>
+            <p class="prod-card__desc">[PLACEHOLDER COPY: Description of heat-cut bags with integrated handles — retail and grocery market applications.]</p>
+            <dl class="prod-card__specs">
+              <div class="spec-row"><dt class="spec-row__label">Material</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Thickness / Gauge</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Bag Size</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Handle Type</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Application</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Colour Options</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="prod-card">
+          <div class="prod-card__visual"><div class="prod-card__visual-placeholder"><span class="prod-card__visual-icon" aria-hidden="true">🔥</span><span>[FILL: product photo]</span></div></div>
+          <div class="prod-card__body">
+            <h3 class="prod-card__name">[FILL: product name]</h3>
+            <p class="prod-card__desc">[PLACEHOLDER COPY: Description of this heat-sealed/heat-cut bag variant.]</p>
+            <dl class="prod-card__specs">
+              <div class="spec-row"><dt class="spec-row__label">Material</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Thickness / Gauge</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Bag Size</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Seal Type</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Application</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Colour Options</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+            </dl>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- ── Category: Printed Film & Bags ─────────────────── -->
+    <div class="product-category reveal" id="printed-film" data-category="printed-film">
+      <div class="product-category__header">
+        <h2 class="product-category__title">Printed Film &amp; Bags</h2>
+        <span class="product-category__count">3 products</span>
+      </div>
+
+      <div style="display:flex; flex-direction:column; gap:var(--sp-5);">
+
+        <article class="prod-card">
+          <div class="prod-card__visual"><div class="prod-card__visual-placeholder"><span class="prod-card__visual-icon" aria-hidden="true">🖨️</span><span>[FILL: product photo]</span></div></div>
+          <div class="prod-card__body">
+            <h3 class="prod-card__name">[FILL: product name — e.g. Custom-Printed Roll Film]</h3>
+            <p class="prod-card__desc">[PLACEHOLDER COPY: Description of flexographic printing on roll film — colour count, registration precision, and retail packaging uses.]</p>
+            <dl class="prod-card__specs">
+              <div class="spec-row"><dt class="spec-row__label">Material</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Thickness / Gauge</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Width</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Print Colours</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Application</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Min. Order Qty</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="prod-card">
+          <div class="prod-card__visual"><div class="prod-card__visual-placeholder"><span class="prod-card__visual-icon" aria-hidden="true">🖨️</span><span>[FILL: product photo]</span></div></div>
+          <div class="prod-card__body">
+            <h3 class="prod-card__name">[FILL: product name — e.g. Printed Carrier Bags]</h3>
+            <p class="prod-card__desc">[PLACEHOLDER COPY: Description of printed carrier/handle bags for branded retail use.]</p>
+            <dl class="prod-card__specs">
+              <div class="spec-row"><dt class="spec-row__label">Material</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Thickness / Gauge</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Bag Size</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Print Colours</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Application</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Min. Order Qty</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="prod-card">
+          <div class="prod-card__visual"><div class="prod-card__visual-placeholder"><span class="prod-card__visual-icon" aria-hidden="true">🖨️</span><span>[FILL: product photo]</span></div></div>
+          <div class="prod-card__body">
+            <h3 class="prod-card__name">[FILL: product name]</h3>
+            <p class="prod-card__desc">[PLACEHOLDER COPY: Description of this printed film/bag variant.]</p>
+            <dl class="prod-card__specs">
+              <div class="spec-row"><dt class="spec-row__label">Material</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Thickness / Gauge</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Size</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Print Colours</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Application</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Min. Order Qty</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+            </dl>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- ── Category: Agricultural / Mulch Film ──────────── -->
+    <!--
+      NOTE for Hasan: Remove or hide this entire section if agricultural/mulch film
+      is not part of the product range. The section uses data-category="agricultural-film"
+      which can be removed from the filter bar and hidden with display:none.
+    -->
+    <div class="product-category reveal" id="agricultural-film" data-category="agricultural-film">
+      <div class="product-category__header">
+        <h2 class="product-category__title">Agricultural / Mulch Film</h2>
+        <span class="product-category__count">3 products</span>
+      </div>
+
+      <div style="display:flex; flex-direction:column; gap:var(--sp-5);">
+
+        <article class="prod-card">
+          <div class="prod-card__visual"><div class="prod-card__visual-placeholder"><span class="prod-card__visual-icon" aria-hidden="true">🌾</span><span>[FILL: product photo]</span></div></div>
+          <div class="prod-card__body">
+            <h3 class="prod-card__name">[FILL: product name — e.g. Black Mulch Film]</h3>
+            <p class="prod-card__desc">[PLACEHOLDER COPY: Description of black mulch film for weed suppression, soil moisture retention, and crop cultivation.]</p>
+            <dl class="prod-card__specs">
+              <div class="spec-row"><dt class="spec-row__label">Material</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Thickness / Gauge</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Width</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Roll Length</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Application</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">UV Stabilised</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="prod-card">
+          <div class="prod-card__visual"><div class="prod-card__visual-placeholder"><span class="prod-card__visual-icon" aria-hidden="true">🌾</span><span>[FILL: product photo]</span></div></div>
+          <div class="prod-card__body">
+            <h3 class="prod-card__name">[FILL: product name — e.g. Greenhouse Cover Film]</h3>
+            <p class="prod-card__desc">[PLACEHOLDER COPY: Description of greenhouse cover/tunnel film — UV treatment, light diffusion, and growing season extension.]</p>
+            <dl class="prod-card__specs">
+              <div class="spec-row"><dt class="spec-row__label">Material</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Thickness / Gauge</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Width</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Roll Length</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Application</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">UV Stabilised</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="prod-card">
+          <div class="prod-card__visual"><div class="prod-card__visual-placeholder"><span class="prod-card__visual-icon" aria-hidden="true">🌾</span><span>[FILL: product photo]</span></div></div>
+          <div class="prod-card__body">
+            <h3 class="prod-card__name">[FILL: product name]</h3>
+            <p class="prod-card__desc">[PLACEHOLDER COPY: Description of this agricultural film variant.]</p>
+            <dl class="prod-card__specs">
+              <div class="spec-row"><dt class="spec-row__label">Material</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Thickness / Gauge</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Width</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Roll Length</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">Application</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+              <div class="spec-row"><dt class="spec-row__label">UV Stabilised</dt><dd class="spec-row__value spec-placeholder">[FILL]</dd></div>
+            </dl>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA Band -->
+<section class="cta-band" aria-labelledby="products-cta-heading">
+  <div class="container">
+    <div class="cta-band__inner reveal">
+      <div>
+        <h2 class="cta-band__heading" id="products-cta-heading">Need a custom specification?</h2>
+        <p class="cta-band__sub">[PLACEHOLDER COPY: One sentence inviting buyers to reach out for custom width, gauge, or printed film requirements.]</p>
+      </div>
+      <div class="cta-band__actions">
+        <a href="contact.html" class="btn btn--accent btn--lg">Request Samples</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-col__logo">ULTRA<span> PLAST</span></div>
+        <p class="footer-col__blurb">[PLACEHOLDER COPY: 2–3 sentence company description.]</p>
+        <div class="social-icons" aria-label="Social media">
+          <a href="#" class="social-icon" aria-label="[FILL: LinkedIn]"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="#" class="social-icon" aria-label="[FILL: Facebook]"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" class="social-icon" aria-label="[FILL: Instagram]"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer-col__heading">Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-col__heading">Products</h3>
+        <ul class="footer-links">
+          <li><a href="#packaging-film">Packaging Film</a></li>
+          <li><a href="#shrink-film">Shrink Film</a></li>
+          <li><a href="#plastic-bags">Plastic Bags</a></li>
+          <li><a href="#heat-sealed-bags">Heat-Sealed Bags</a></li>
+          <li><a href="#printed-film">Printed Film &amp; Bags</a></li>
+          <li><a href="#agricultural-film">Agricultural Film</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-col__heading">Contact</h3>
+        <ul class="footer-contact-list">
+          <li class="footer-contact-item"><svg class="footer-contact-item__icon" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M9 1C5.69 1 3 3.69 3 7c0 4.5 6 10 6 10s6-5.5 6-10c0-3.31-2.69-6-6-6zm0 8a2 2 0 1 1 0-4 2 2 0 0 1 0 4z"/></svg><span>[FILL: address]</span></li>
+          <li class="footer-contact-item"><svg class="footer-contact-item__icon" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 3h2l2 4.5-1.5 1a11 11 0 0 0 5 5l1-1.5L15 13v2a2 2 0 0 1-2 2A13 13 0 0 1 1 5a2 2 0 0 1 2-2z"/></svg><span>[FILL: phone]</span></li>
+          <li class="footer-contact-item"><svg class="footer-contact-item__icon" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><rect x="1" y="4" width="16" height="11" rx="2"/><path d="m1 4 8 7 8-7"/></svg><span>[FILL: email]</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-bottom__copy">&copy; <span id="footer-year"></span> Ultra Plast. All rights reserved.</p>
+      <div class="footer-bottom__film-line" aria-hidden="true"></div>
+      <p class="footer-bottom__copy">Plastic Film Manufacturing</p>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById('footer-year').textContent = new Date().getFullYear();</script>
+<script src="js/main.js"></script>
+</body>
+</html>

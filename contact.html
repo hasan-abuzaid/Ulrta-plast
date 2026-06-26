@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Ultra Plast — [FILL: address], [FILL: phone], [FILL: email]" />
+  <title>Contact — Ultra Plast</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <!-- [FILL: favicon] -->
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header" role="banner">
+  <div class="container">
+    <a href="index.html" class="site-logo" aria-label="Ultra Plast — Home">
+      <span class="site-logo__mark" aria-hidden="true"></span>
+      <span class="site-logo__text">ULTRA<span> PLAST</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="index.html"    class="site-nav__link">Home</a>
+      <a href="products.html" class="site-nav__link">Products</a>
+      <a href="about.html"    class="site-nav__link">About</a>
+      <a href="contact.html"  class="site-nav__link" aria-current="page">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button class="lang-toggle__btn is-active" data-lang="en" aria-pressed="true">EN</button>
+        <button class="lang-toggle__btn" data-lang="ar" aria-pressed="false" title="Arabic (coming soon)">AR</button>
+      </div>
+      <button class="menu-toggle" id="menu-toggle" aria-controls="mobile-nav" aria-expanded="false" aria-label="Open navigation menu">
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobile-nav">
+  <div class="mobile-nav__backdrop"></div>
+  <nav class="mobile-nav__panel" aria-label="Mobile navigation">
+    <ul class="mobile-nav__links">
+      <li><a href="index.html"    class="mobile-nav__link">Home <span aria-hidden="true">→</span></a></li>
+      <li><a href="products.html" class="mobile-nav__link">Products <span aria-hidden="true">→</span></a></li>
+      <li><a href="about.html"    class="mobile-nav__link">About <span aria-hidden="true">→</span></a></li>
+      <li><a href="contact.html"  class="mobile-nav__link">Contact <span aria-hidden="true">→</span></a></li>
+    </ul>
+    <div class="lang-toggle" role="group" aria-label="Language">
+      <button class="lang-toggle__btn is-active" data-lang="en">EN</button>
+      <button class="lang-toggle__btn" data-lang="ar">AR</button>
+    </div>
+  </nav>
+</div>
+
+<main id="main-content">
+
+<!-- PAGE HERO -->
+<section class="page-hero" aria-label="Contact page header">
+  <div class="container">
+    <div class="page-hero__content">
+      <p class="page-hero__eyebrow">Get in Touch</p>
+      <h1 class="page-hero__heading">Contact Ultra Plast</h1>
+      <p class="page-hero__desc">[PLACEHOLDER COPY: 1–2 sentences inviting buyers, distributors, or industry partners to reach out for samples, specifications, or pricing inquiries.]</p>
+    </div>
+  </div>
+</section>
+
+<div class="film-divider" aria-hidden="true"></div>
+
+<!-- ╔══════════════════════════════════════════════════════╗
+     ║  CONTACT LAYOUT                                      ║
+     ╚══════════════════════════════════════════════════════╝ -->
+<section class="section" aria-labelledby="contact-form-heading">
+  <div class="container">
+    <div class="contact-layout">
+
+      <!-- ── Left: Contact Form ───────────────────────── -->
+      <div class="reveal">
+        <p class="section-eyebrow">Send a Message</p>
+        <h2 class="section-heading" id="contact-form-heading" style="margin-bottom:var(--sp-6);">
+          How can we help?
+        </h2>
+
+        <div class="contact-form">
+          <!-- Form -->
+          <div id="contact-form-wrap">
+            <!--
+              TODO: wire form — on submit, POST form data to your backend/service.
+              Options: Formspree, Netlify Forms, EmailJS, or custom API endpoint.
+              Remove the preventDefault() call in main.js once wired.
+            -->
+            <form
+              id="contact-form"
+              novalidate
+              aria-label="Contact form"
+            >
+              <div class="form-grid">
+
+                <div class="form-group">
+                  <label class="form-label" for="field-name">
+                    Name <abbr title="required">*</abbr>
+                  </label>
+                  <input
+                    class="form-input"
+                    type="text"
+                    id="field-name"
+                    name="name"
+                    autocomplete="name"
+                    placeholder="Your full name"
+                    data-required
+                    aria-required="true"
+                  />
+                  <span class="form-error-msg" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="field-company">
+                    Company
+                  </label>
+                  <input
+                    class="form-input"
+                    type="text"
+                    id="field-company"
+                    name="company"
+                    autocomplete="organization"
+                    placeholder="Company name (optional)"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="field-email">
+                    Email <abbr title="required">*</abbr>
+                  </label>
+                  <input
+                    class="form-input"
+                    type="email"
+                    id="field-email"
+                    name="email"
+                    autocomplete="email"
+                    placeholder="you@company.com"
+                    data-required
+                    aria-required="true"
+                  />
+                  <span class="form-error-msg" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="field-phone">
+                    Phone
+                  </label>
+                  <input
+                    class="form-input"
+                    type="tel"
+                    id="field-phone"
+                    name="phone"
+                    autocomplete="tel"
+                    placeholder="+XX XXX XXX XXXX"
+                  />
+                </div>
+
+                <div class="form-group form-group--full">
+                  <label class="form-label" for="field-message">
+                    Message <abbr title="required">*</abbr>
+                  </label>
+                  <textarea
+                    class="form-textarea"
+                    id="field-message"
+                    name="message"
+                    placeholder="Describe your requirements, product type, quantity, or any questions…"
+                    data-required
+                    aria-required="true"
+                  ></textarea>
+                  <span class="form-error-msg" aria-live="polite"></span>
+                </div>
+
+              </div>
+
+              <div class="form-submit-row">
+                <button type="submit" class="btn btn--accent btn--lg">
+                  Send Message
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M10 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+                <p style="font-size:var(--text-xs); color:var(--color-ink-muted); line-height:1.5;">
+                  We typically respond within 1–2 business days.<br>
+                  Fields marked <abbr title="required" style="color:var(--color-amber);">*</abbr> are required.
+                </p>
+              </div>
+
+            </form>
+          </div>
+
+          <!-- Success state (shown after submit) -->
+          <div id="form-success" class="form-success" aria-live="polite" aria-atomic="true">
+            <div class="form-success__icon" aria-hidden="true">✓</div>
+            <h3 class="form-success__title">Message received</h3>
+            <p class="form-success__sub">Thank you for reaching out. We'll be in touch with you shortly.</p>
+            <a href="index.html" class="btn btn--outline" style="margin-top:var(--sp-2);">Back to Home</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── Right: Contact Details ─────────────────── -->
+      <div class="contact-info reveal">
+
+        <!-- Office details -->
+        <div class="contact-info-card">
+          <h3 class="contact-info-card__heading">Office &amp; Factory</h3>
+
+          <div class="contact-detail">
+            <svg class="contact-detail__icon" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+              <path d="M9 1C5.69 1 3 3.69 3 7c0 4.5 6 10 6 10s6-5.5 6-10c0-3.31-2.69-6-6-6zm0 8a2 2 0 1 1 0-4 2 2 0 0 1 0 4z"/>
+            </svg>
+            <div>
+              <p class="contact-detail__label">Address</p>
+              <p>[FILL: address — street, city, country]</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <svg class="contact-detail__icon" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+              <rect x="2" y="2" width="14" height="14" rx="2"/><path d="M6 6h6M6 9h6M6 12h4"/>
+            </svg>
+            <div>
+              <p class="contact-detail__label">P.O. Box</p>
+              <p>[FILL: P.O. Box number]</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <svg class="contact-detail__icon" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+              <path d="M3 3h2l2 4.5-1.5 1a11 11 0 0 0 5 5l1-1.5L15 13v2a2 2 0 0 1-2 2A13 13 0 0 1 1 5a2 2 0 0 1 2-2z"/>
+            </svg>
+            <div>
+              <p class="contact-detail__label">Phone</p>
+              <p>[FILL: phone number]</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <svg class="contact-detail__icon" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+              <path d="M3 3h2l2 4.5-1.5 1a11 11 0 0 0 5 5l1-1.5L15 13v2a2 2 0 0 1-2 2A13 13 0 0 1 1 5a2 2 0 0 1 2-2z"/><path d="M14 3h1" stroke-dasharray="2 2"/>
+            </svg>
+            <div>
+              <p class="contact-detail__label">Fax</p>
+              <p>[FILL: fax number]</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <svg class="contact-detail__icon" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+              <rect x="1" y="4" width="16" height="11" rx="2"/><path d="m1 4 8 7 8-7"/>
+            </svg>
+            <div>
+              <p class="contact-detail__label">Email</p>
+              <p>[FILL: email address]</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Business hours -->
+        <div class="contact-info-card">
+          <h3 class="contact-info-card__heading">Business Hours</h3>
+
+          <div class="contact-detail">
+            <svg class="contact-detail__icon" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+              <circle cx="9" cy="9" r="7"/><path d="M9 5v4l2.5 2.5"/>
+            </svg>
+            <div>
+              <p class="contact-detail__label">Working Days</p>
+              <p>[FILL: e.g. Sunday – Thursday, 8:00 AM – 5:00 PM]</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <svg class="contact-detail__icon" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+              <circle cx="9" cy="9" r="7"/><path d="M9 5v4l2.5 2.5"/>
+            </svg>
+            <div>
+              <p class="contact-detail__label">Weekend</p>
+              <p>[FILL: e.g. Friday – Saturday: Closed]</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Map embed slot -->
+        <div class="contact-info-card" style="padding:0; overflow:hidden;">
+          <!-- [FILL: Google Maps embed] — paste <iframe> from Google Maps "Share → Embed a map" here -->
+          <div class="map-slot" aria-label="Map — [FILL: factory location]" role="img">
+            <!-- [FILL: Google Maps embed] -->
+            <span style="font-family:var(--font-display); font-size:var(--text-xs); letter-spacing:.06em; text-transform:uppercase;">[FILL: Google Maps embed]</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-col__logo">ULTRA<span> PLAST</span></div>
+        <p class="footer-col__blurb">[PLACEHOLDER COPY: 2–3 sentence company description.]</p>
+        <div class="social-icons" aria-label="Social media">
+          <a href="#" class="social-icon" aria-label="[FILL: LinkedIn]"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="#" class="social-icon" aria-label="[FILL: Facebook]"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" class="social-icon" aria-label="[FILL: Instagram]"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer-col__heading">Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-col__heading">Products</h3>
+        <ul class="footer-links">
+          <li><a href="products.html#packaging-film">Packaging Film</a></li>
+          <li><a href="products.html#shrink-film">Shrink Film</a></li>
+          <li><a href="products.html#plastic-bags">Plastic Bags</a></li>
+          <li><a href="products.html#heat-sealed-bags">Heat-Sealed Bags</a></li>
+          <li><a href="products.html#printed-film">Printed Film &amp; Bags</a></li>
+          <li><a href="products.html#agricultural-film">Agricultural Film</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-col__heading">Contact</h3>
+        <ul class="footer-contact-list">
+          <li class="footer-contact-item"><svg class="footer-contact-item__icon" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M9 1C5.69 1 3 3.69 3 7c0 4.5 6 10 6 10s6-5.5 6-10c0-3.31-2.69-6-6-6zm0 8a2 2 0 1 1 0-4 2 2 0 0 1 0 4z"/></svg><span>[FILL: address]</span></li>
+          <li class="footer-contact-item"><svg class="footer-contact-item__icon" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 3h2l2 4.5-1.5 1a11 11 0 0 0 5 5l1-1.5L15 13v2a2 2 0 0 1-2 2A13 13 0 0 1 1 5a2 2 0 0 1 2-2z"/></svg><span>[FILL: phone]</span></li>
+          <li class="footer-contact-item"><svg class="footer-contact-item__icon" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><rect x="1" y="4" width="16" height="11" rx="2"/><path d="m1 4 8 7 8-7"/></svg><span>[FILL: email]</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-bottom__copy">&copy; <span id="footer-year"></span> Ultra Plast. All rights reserved.</p>
+      <div class="footer-bottom__film-line" aria-hidden="true"></div>
+      <p class="footer-bottom__copy">Plastic Film Manufacturing</p>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById('footer-year').textContent = new Date().getFullYear();</script>
+<script src="js/main.js"></script>
+</body>
+</html>
